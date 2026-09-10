@@ -50,7 +50,7 @@ export class PostsContext {
                 files.push(...subfiles)
             } else if (entry.isFile() && entry.name.endsWith(this.suffix)) {
                 const slug = entry.name.startsWith('index.') && router.length > 0 // Do not process index.mdx in the root directory
-                    ? router.length ? router.join("/") : 'index'
+                    ? router.join("/")
                     : [...router, entry.name.replace(/\.mdx$/, '')].join("/")
                 files.push({
                     slug: slug,
