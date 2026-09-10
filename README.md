@@ -22,7 +22,7 @@ Hi, I'm Chrisy — a software engineer who writes code and takes photos.
 | Styling          | Tailwind CSS v4                    |
 | Animation        | Framer Motion                      |
 | Syntax Highlight | Shiki                              |
-| Fonts            | Nunito + Noto Sans SC + Maple Mono |
+| Fonts            | Nunito + Maple Mono |
 | Deployment       | Cloudflare Pages                   |
 
 ## Features

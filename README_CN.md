@@ -20,7 +20,7 @@
 | 样式   | Tailwind CSS v4                    |
 | 动效   | Framer Motion                      |
 | 代码高亮 | Shiki                              |
-| 字体   | Nunito + Noto Sans SC + Maple Mono |
+| 字体   | Nunito + Maple Mono |
 | 部署   | Cloudflare Pages                   |
 
 ## 特性
