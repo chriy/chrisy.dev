@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-    metadataBase: new URL('https://chrisy.dev'),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://chrisy.dev'),
     title: {
         default: 'Chrisy - Software Engineer',
         template: '%s | Chrisy'
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
     return (
-        <html lang="en" className='no-scrollbar' suppressHydrationWarning>
+        <html lang="zh-CN" className='no-scrollbar' suppressHydrationWarning>
         <body className={ clsx(
             "bg-theme-light dark:bg-theme-dark transition-colors duration-300", maple.className
         ) }>

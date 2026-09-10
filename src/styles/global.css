@@ -11,13 +11,12 @@
 
 :root {
     --font-nunito-en: initial;
-    --font-noto-sans-sc: initial;
     --font-maple-en: initial;
 }
 
 @theme {
-    --font-sans: var(--font-nunito-en), var(--font-noto-sans-sc), ui-sans-serif, system-ui;
-    --font-mono: var(--font-maple-en), var(--font-noto-sans-sc), ui-monospace, monospace;
+    --font-sans: var(--font-nunito-en), ui-sans-serif, system-ui;
+    --font-mono: var(--font-maple-en), ui-monospace, monospace;
 }
 
 @layer base {

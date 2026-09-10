@@ -52,6 +52,8 @@ export default function Header() {
                         <button
                             type="button"
                             onClick={() => setColspan(!colspan)}
+                            aria-label="Toggle navigation menu"
+                            aria-expanded={colspan}
                             className="md:hidden p-2 rounded-full text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-white/5 transition-colors"
                         >
                             <svg
