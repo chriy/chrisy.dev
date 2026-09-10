@@ -1,11 +1,10 @@
 'use client'
 
-import { Mail, MapPin, Radio } from "lucide-react";
+import { Github, Mail, MapPin, Radio } from "lucide-react";
 import Link from "next/link";
 import React from "react";
 import { clsx } from "clsx";
 import { maple } from "@/lib/font";
-import { FaGithub } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 
@@ -18,7 +17,7 @@ export default function Contact() {
             detail: 'Building systems and contributing to open source.',
             className: "hover:border-zinc-200 hover:bg-zinc-50/50 dark:hover:border-zinc-800 dark:hover:bg-zinc-800/10",
             iconBg: "bg-neutral-100 text-neutral-900 dark:bg-neutral-900 dark:text-white",
-            icon: <FaGithub size={32}/>
+            icon: <Github size={32}/>
         },
         {
             name: 'Email',
