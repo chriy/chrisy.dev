@@ -82,7 +82,7 @@ const profileCodeLines: TerminalLine[] = [
     ], true),
     createCodeLine([
         { text: "    role:", className: "text-zinc-400" },
-        { text: ' "Software Engineer"', className: "text-emerald-400" },
+        { text: ' "Full-Stack Engineer"', className: "text-emerald-400" },
         { text: ",", className: "text-zinc-500" },
     ], true),
     createCodeLine([
@@ -442,7 +442,7 @@ export default function Hero() {
                             你好，我是 <span className="dark:text-yellow-300 text-yellow-400 font-extrabold text-lg">Chrisy</span>
                         </p>
                         <p className="text-base text-zinc-500 leading-relaxed max-w-md">
-                            一名软件工程师 <LineDivider/> 工作时敲键盘，闲暇时按快门 ：)
+                            全栈开发工程师 <LineDivider/> 工作时敲键盘，闲暇时按快门 ：)
                             <span className="block mt-4 text-zinc-700 italic">
                                 Solving problems with code, exploring the world through the lens.
                             </span>

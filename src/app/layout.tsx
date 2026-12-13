@@ -20,12 +20,12 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://chrisy.dev'),
     title: {
-        default: 'Chrisy - Software Engineer',
+        default: 'Chrisy - Full-Stack AI Engineer',
         template: '%s | Chrisy'
     },
-    description: "Hi, I'm Chrisy, a software engineer who loves building things.",
+    description: "Hi, I'm Chrisy, a full-stack engineer who loves building things.",
     keywords: [
-        'Chrisy', 'Software Engineer', 'Backend Developer', 'Photography',
+        'Chrisy', 'AI Full-Stack Engineer', 'Full-Stack AI Engineer', 'Backend Developer', 'Photography',
         'Java', 'TypeScript', 'React', 'Next.js', 'Node.js'
     ],
     authors: [{ name: 'Chrisy', url: 'https://chrisy.dev' }],

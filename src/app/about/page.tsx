@@ -34,7 +34,7 @@ export default function About() {
                             Notes, and a little light.
                         </h1>
                         <p className="mt-7 max-w-md text-base leading-8 text-zinc-600 dark:text-zinc-400">
-                            2021 年毕业于长沙大学 (Changsha University) 计算机专业。目前以后端开发为主，同时也能独立做前端开发。
+                            2021 年毕业于长沙大学 (Changsha University) 计算机专业。目前是一名AI全栈开发工程师。
                         </p>
                         <p className="mt-7 max-w-md text-base leading-8 text-zinc-600 dark:text-zinc-400">
                             在碎片化的时代，留一个安静的角落，记录技术上的坑与路，以及生活中的一些光影。
